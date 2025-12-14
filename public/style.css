@@ -1,0 +1,24 @@
+body {
+    /* display: flex; */
+    text-align: center;
+    justify-content: center;
+}
+
+h1{
+    color: maroon;
+}
+
+.post{
+    display: block;
+    text-align: center;
+    background-color:rgb(250, 215, 214);
+    width: 22rem;
+    border-radius: 8px;
+    margin-left: 30rem;
+}
+
+button {
+    background-color: rgb(180, 27, 27);
+    color: aquamarine;
+}
+
